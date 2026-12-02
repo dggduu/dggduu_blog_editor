@@ -1,0 +1,14 @@
+# dependencies
+node_modules
+
+# build output
+dist
+out
+
+# 本地站点配置（记录上次打开的 Hugo 目录）
+.editor-config.json
+
+# 临时文件
+.tmp
+*.log
+.DS_Store

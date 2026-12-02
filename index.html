@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Hugo Editor · 博客编辑器</title>
+    <script>
+      try {
+        var m = localStorage.getItem('hugo-editor-mode')
+        var dark = m ? m === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
+        document.documentElement.style.background = dark ? '#141218' : '#FEF7FF'
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

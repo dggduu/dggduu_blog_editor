@@ -1,0 +1,40 @@
+{
+  "name": "hugo-editor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hugo 博客可视化编辑器（Material Design 3）",
+  "scripts": {
+    "dev": "bun run scripts/dev.ts",
+    "server": "bun run server/index.ts",
+    "build": "vite build",
+    "start": "bun run server/index.ts --static",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@iarna/toml": "^2.2.5",
+    "@material/material-color-utilities": "^0.4.0",
+    "@mui/icons-material": "^9.6.0",
+    "@mui/material": "^9.6.0",
+    "js-yaml": "^5.5.0",
+    "katex": "^0.19.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "rehype-katex": "^7.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^5",
+    "vite": "^8.4.0"
+  }
+}
